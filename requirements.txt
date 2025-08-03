@@ -1,0 +1,12 @@
+streamlit
+langchain
+langgraph
+langsmith
+sentence-transformers
+qdrant-client
+requests
+python-dotenv
+PyPDF2
+pytest
+groq
+dotenv
